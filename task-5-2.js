@@ -9,10 +9,10 @@ let incomeForPeriod = deposit * (1 + ratePerMonth) ** periodInMonths;
 
 if (incomeForPeriod > houseCost) {
   console.log(
-    `Вы сможете купить дом! Сумма дохода по депозиту: ${incomeForPeriod}$, это больше чем цена домa`,
+    `Вы сможете купить дом! Сумма дохода по депозиту: ${incomeForPeriod.toFixed(2)}$, это больше чем цена домa!`,
   );
 } else {
   console.log(
-    `Вы не сможете купить дом! Сумма дохода по депозиту:Сумма ${incomeForPeriod}$, это меньше чем цена домa`,
+    `Вы не сможете купить дом! Сумма дохода по депозиту:Сумма ${incomeForPeriod.toFixed(2)}$, это меньше чем цена домa!`,
   );
 }
