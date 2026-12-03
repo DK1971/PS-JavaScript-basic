@@ -26,9 +26,17 @@ const city = undefined;
 const nickname = "";
 const count = 0;
 
-let cityDefault;
-let nicknameDefault;
-let countDefault;
-let cityFallback;
-let nicknameFallback;
-let countFallback;
+let cityDefault = city ?? "Москва";
+let nicknameDefault = nickname ?? "Гость";
+let countDefault = count ?? 5;
+
+let cityFallback = city || "Москва";
+let nicknameFallback = nickname || "Гость";
+let countFallback = count || 5;
+
+console.log("cityDefault: " + cityDefault);
+console.log("nicknameDefault: " + nicknameDefault);
+console.log("countDefault: " + countDefault);
+console.log("cityFallback: " + cityFallback);
+console.log("nicknameFallback: " + nicknameFallback);
+console.log("countFallback: " + countFallback);
