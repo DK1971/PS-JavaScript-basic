@@ -21,3 +21,14 @@
 // cityFallback: Москва
 // nicknameFallback: Гость
 // countFallback: 5
+
+const city = undefined;
+const nickname = "";
+const count = 0;
+
+let cityDefault;
+let nicknameDefault;
+let countDefault;
+let cityFallback;
+let nicknameFallback;
+let countFallback;
